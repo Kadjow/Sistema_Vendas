@@ -1,2 +1,7 @@
 *.pyc
 */__pycache__
+
+# Segredos locais: nunca versionar
+.env
+**/.env
+!.env.example

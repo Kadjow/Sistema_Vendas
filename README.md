@@ -53,3 +53,16 @@ Este é um CRM de vendas desenvolvido como um trabalho acadêmico. O sistema con
 - **Saymon Carneiro de Bastiani** - 🐍 Responsável pelo Middleware (Python).
 
 ---
+
+---
+
+## Configuração local
+
+O app mobile lê as variáveis de um arquivo `Flutter/.env`, que não é versionado. Copie o exemplo e preencha com os seus valores:
+
+```bash
+cp Flutter/.env.example Flutter/.env
+```
+
+Use apenas a chave `anon` do Supabase no app. A chave `service_role` nunca deve ir para o app nem para o repositório.
+

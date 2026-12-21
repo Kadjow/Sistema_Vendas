@@ -12,10 +12,6 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await dotenv.load();
 
-  print('→ Variáveis de ambiente carregadas (.env)');
-  print('SUPABASE_URL: ${dotenv.env['SUPABASE_URL']}');
-  print('SUPABASE_KEY: ${dotenv.env['SUPABASE_KEY']}');
-  print('MIDDLEWARE_URL: ${dotenv.env['MIDDLEWARE_URL']}');
 
   await Supabase.initialize(
     url: dotenv.env['SUPABASE_URL']!,

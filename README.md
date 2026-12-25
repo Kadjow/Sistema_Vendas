@@ -1,6 +1,8 @@
 # Sistema Vendas
 # CRM de Vendas
 
+> **Demo ao vivo:** [devdag.com.br/projetos/spark](https://devdag.com.br/projetos/spark) · versão web do app de vendas, recriada em React (pasta [`Web/`](Web/)), roda no navegador sem cadastro.
+
 ## Sobre o Projeto
 
 Este é um CRM de vendas desenvolvido como um trabalho acadêmico. O sistema consiste em:
